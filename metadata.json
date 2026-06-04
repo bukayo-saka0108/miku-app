@@ -1,0 +1,6 @@
+{
+  "name": "初音ミク マジカル・キックオフ 2026",
+  "description": "初音ミクのサッカー＆シンセサイザーリズムアクションゲーム。音楽のサビのタイミングに合わせてマジカルシュートを決めよう！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
